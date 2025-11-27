@@ -1,0 +1,10 @@
+# Ignorar dependências e arquivos de sistema
+node_modules/
+.DS_Store
+*.log
+npm-debug.log*
+.vscode/
+dist/
+
+# Build outputs
+build/
